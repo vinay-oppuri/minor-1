@@ -1,0 +1,975 @@
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15059854627512180037 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15059854627512180037 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_15059854627512180037 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_15059854627512180037 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_15059854627512180037
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_5425902341212758352 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_5425902341212758352 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_5425902341212758352 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_5425902341212758352 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_5425902341212758352
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_11470314133376635817 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_11470314133376635817 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_11470314133376635817 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_11470314133376635817 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_11470314133376635817
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8851677519622736134 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8851677519622736134 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8851677519622736134 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8851677519622736134 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_8851677519622736134
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_7116920729245134377 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_7116920729245134377 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7116920729245134377 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_7116920729245134377 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_7116920729245134377
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15297395410456536959 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15297395410456536959 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_15297395410456536959 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_15297395410456536959 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_15297395410456536959
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_13799697252619964357 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_13799697252619964357 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_13799697252619964357 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_13799697252619964357 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_13799697252619964357
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1358333809816157496 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1358333809816157496 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_1358333809816157496 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_1358333809816157496 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_1358333809816157496
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_16921484012979088889 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_16921484012979088889 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_16921484012979088889 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_16921484012979088889 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_16921484012979088889
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_7174940364878400237 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_7174940364878400237 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7174940364878400237 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_7174940364878400237 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_7174940364878400237
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12729816071982173466 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12729816071982173466 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12729816071982173466 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12729816071982173466 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12729816071982173466
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_13611784609237695700 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_13611784609237695700 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 ERROR dfs.DataNode$DataXceiver: Exception in receiveBlock for blk_13611784609237695700
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_4689393452471437442 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_4689393452471437442 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_4689393452471437442 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_4689393452471437442 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_4689393452471437442
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_9379026417936283565 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_9379026417936283565 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_9379026417936283565 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_9379026417936283565 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_9379026417936283565
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2350274209235623652 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2350274209235623652 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2350274209235623652 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2350274209235623652 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_2350274209235623652
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_7158261649915766783 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_7158261649915766783 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7158261649915766783 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_7158261649915766783 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_7158261649915766783
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_17278810698550115743 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_17278810698550115743 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_17278810698550115743 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_17278810698550115743 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_17278810698550115743
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_13861059405749420887 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_13861059405749420887 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_13861059405749420887 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_13861059405749420887 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_13861059405749420887
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_5333677998234188169 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_5333677998234188169 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_5333677998234188169 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_5333677998234188169 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_5333677998234188169
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_16321473364409136931 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_16321473364409136931 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_16321473364409136931 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_16321473364409136931 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_16321473364409136931
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_202130181415886074 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_202130181415886074 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_202130181415886074 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_202130181415886074 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_202130181415886074
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_6567256275465344098 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_6567256275465344098 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_6567256275465344098 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_6567256275465344098 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_6567256275465344098
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3064850451589353297 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3064850451589353297 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_3064850451589353297 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_3064850451589353297 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_3064850451589353297
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_7080884107346704417 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_7080884107346704417 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7080884107346704417 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_7080884107346704417 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_7080884107346704417
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14810251897009454609 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14810251897009454609 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_14810251897009454609 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_14810251897009454609 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_14810251897009454609
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_11920936693055107021 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_11920936693055107021 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_11920936693055107021 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_11920936693055107021 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_11920936693055107021
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1156280664589327905 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1156280664589327905 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_1156280664589327905 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_1156280664589327905 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_1156280664589327905
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_13293898646336008922 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_13293898646336008922 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_13293898646336008922 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_13293898646336008922 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_13293898646336008922
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15547852513101003408 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15547852513101003408 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_15547852513101003408 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_15547852513101003408 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_15547852513101003408
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2470752670364823758 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2470752670364823758 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2470752670364823758 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2470752670364823758 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_2470752670364823758
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_9470052513261038919 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_9470052513261038919 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_9470052513261038919 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_9470052513261038919 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_9470052513261038919
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_10737515469026656235 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_10737515469026656235 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_10737515469026656235 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_10737515469026656235 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_10737515469026656235
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_11002172016850290301 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_11002172016850290301 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_11002172016850290301 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_11002172016850290301 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_11002172016850290301
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15101331398990905821 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15101331398990905821 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_15101331398990905821 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_15101331398990905821 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_15101331398990905821
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_4035619668832691561 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_4035619668832691561 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_4035619668832691561 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_4035619668832691561 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_4035619668832691561
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_4352705188805968208 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_4352705188805968208 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_4352705188805968208 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_4352705188805968208 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_4352705188805968208
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_506597967766920933 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_506597967766920933 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_506597967766920933 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_506597967766920933 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_506597967766920933
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15623793396299662540 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15623793396299662540 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_15623793396299662540 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_15623793396299662540 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_15623793396299662540
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_17871494170517836519 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_17871494170517836519 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_17871494170517836519 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_17871494170517836519 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_17871494170517836519
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_9460407504510726973 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_9460407504510726973 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_9460407504510726973 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_9460407504510726973 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_9460407504510726973
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_18213130715344634331 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_18213130715344634331 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_18213130715344634331 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_18213130715344634331 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_18213130715344634331
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_7347396513621361981 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_7347396513621361981 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7347396513621361981 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_7347396513621361981 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_7347396513621361981
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1234044226402094910 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1234044226402094910 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 ERROR dfs.DataNode$DataXceiver: Exception in receiveBlock for blk_1234044226402094910
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_17404910029846572487 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_17404910029846572487 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_17404910029846572487 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_17404910029846572487 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_17404910029846572487
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_5090102481360340936 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_5090102481360340936 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_5090102481360340936 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_5090102481360340936 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_5090102481360340936
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_11420653792235865835 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_11420653792235865835 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_11420653792235865835 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_11420653792235865835 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_11420653792235865835
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12756351311745558536 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12756351311745558536 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12756351311745558536 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12756351311745558536 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12756351311745558536
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_17345683109023083474 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_17345683109023083474 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_17345683109023083474 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_17345683109023083474 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_17345683109023083474
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15082127335279156648 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15082127335279156648 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 ERROR dfs.DataNode$DataXceiver: Exception in receiveBlock for blk_15082127335279156648
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_477347719342565234 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_477347719342565234 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_477347719342565234 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_477347719342565234 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_477347719342565234
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1103793030107863389 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1103793030107863389 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_1103793030107863389 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_1103793030107863389 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_1103793030107863389
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_95669564894684258 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_95669564894684258 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_95669564894684258 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_95669564894684258 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_95669564894684258
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15376411725395901773 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15376411725395901773 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_15376411725395901773 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_15376411725395901773 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_15376411725395901773
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_16846649653804407540 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_16846649653804407540 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_16846649653804407540 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_16846649653804407540 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_16846649653804407540
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_4881080172138854438 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_4881080172138854438 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_4881080172138854438 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_4881080172138854438 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_4881080172138854438
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_331971838365170637 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_331971838365170637 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_331971838365170637 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_331971838365170637 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_331971838365170637
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_6506801225402241408 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_6506801225402241408 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_6506801225402241408 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_6506801225402241408 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_6506801225402241408
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_213971681407054785 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_213971681407054785 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_213971681407054785 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_213971681407054785 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_213971681407054785
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_942556504805836811 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_942556504805836811 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 ERROR dfs.DataNode$DataXceiver: Exception in receiveBlock for blk_942556504805836811
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_7743734530341351513 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_7743734530341351513 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7743734530341351513 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_7743734530341351513 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_7743734530341351513
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3737310224577627293 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3737310224577627293 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 ERROR dfs.DataNode$DataXceiver: Exception in receiveBlock for blk_3737310224577627293
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_535475899872848074 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_535475899872848074 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_535475899872848074 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_535475899872848074 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_535475899872848074
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14056639778526809122 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14056639778526809122 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 ERROR dfs.DataNode$DataXceiver: Exception in receiveBlock for blk_14056639778526809122
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_524153939461222055 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_524153939461222055 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_524153939461222055 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_524153939461222055 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_524153939461222055
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15733272346747677213 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15733272346747677213 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_15733272346747677213 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_15733272346747677213 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_15733272346747677213
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14274045445589908684 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14274045445589908684 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_14274045445589908684 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_14274045445589908684 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_14274045445589908684
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8936007035002554239 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8936007035002554239 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8936007035002554239 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8936007035002554239 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_8936007035002554239
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_689166365504890257 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_689166365504890257 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_689166365504890257 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_689166365504890257 is received from 10.250.19.102:50010
+081109 203518 143 WARN dfs.DataNode$DataXceiver: Verification failed for blk_689166365504890257
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_147095366034741252 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_147095366034741252 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_147095366034741252 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_147095366034741252 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_147095366034741252
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_7920627711786649962 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_7920627711786649962 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7920627711786649962 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_7920627711786649962 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_7920627711786649962
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2496800215339327875 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2496800215339327875 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2496800215339327875 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2496800215339327875 is received from 10.250.19.102:50010
+081109 203518 143 WARN dfs.DataNode$DataXceiver: Verification failed for blk_2496800215339327875
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_18266281434896440530 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_18266281434896440530 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_18266281434896440530 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_18266281434896440530 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_18266281434896440530
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1647023524275475063 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1647023524275475063 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 ERROR dfs.DataNode$DataXceiver: Exception in receiveBlock for blk_1647023524275475063
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8490824640078996395 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8490824640078996395 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8490824640078996395 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8490824640078996395 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_8490824640078996395
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14876232031171000833 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14876232031171000833 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_14876232031171000833 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_14876232031171000833 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_14876232031171000833
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_13205364521252919257 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_13205364521252919257 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_13205364521252919257 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_13205364521252919257 is received from 10.250.19.102:50010
+081109 203518 143 WARN dfs.DataNode$DataXceiver: Verification failed for blk_13205364521252919257
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14134373664830449675 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14134373664830449675 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_14134373664830449675 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_14134373664830449675 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_14134373664830449675
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_17161971999091536998 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_17161971999091536998 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_17161971999091536998 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_17161971999091536998 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_5015860913797458801 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_5015860913797458801 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_5015860913797458801 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_5015860913797458801 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_5015860913797458801
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_16556528682522557406 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_16556528682522557406 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_16556528682522557406 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_16556528682522557406 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_16556528682522557406
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2294213735527375789 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2294213735527375789 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2294213735527375789 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2294213735527375789 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_2294213735527375789
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_13027978999769146198 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_13027978999769146198 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_13027978999769146198 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_13027978999769146198 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_13027978999769146198
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_9577058751034143403 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_9577058751034143403 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_9577058751034143403 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_9577058751034143403 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_9577058751034143403
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12044888862170122088 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12044888862170122088 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12044888862170122088 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12044888862170122088 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12044888862170122088
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_7341389451757181235 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_7341389451757181235 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7341389451757181235 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_7341389451757181235 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_7341389451757181235
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3973749651205729281 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3973749651205729281 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_3973749651205729281 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_3973749651205729281 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_17179818167600546419 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_17179818167600546419 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_17179818167600546419 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_17179818167600546419 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_17179818167600546419
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_18341830205657634389 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_18341830205657634389 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_18341830205657634389 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_18341830205657634389 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_18341830205657634389
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_13181250997419490137 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_13181250997419490137 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_13181250997419490137 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_13181250997419490137 is received from 10.250.19.102:50010
+081109 203518 143 WARN dfs.DataNode$DataXceiver: Verification failed for blk_13181250997419490137
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_4955686312294588581 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_4955686312294588581 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_4955686312294588581 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_4955686312294588581 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_4955686312294588581
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_589150578983593634 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_589150578983593634 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_589150578983593634 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_589150578983593634 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_589150578983593634
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_13945496731131628229 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_13945496731131628229 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_13945496731131628229 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_13945496731131628229 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_13945496731131628229
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_17687068967593311782 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_17687068967593311782 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_17687068967593311782 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_17687068967593311782 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_17687068967593311782
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14786633257978093038 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14786633257978093038 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_14786633257978093038 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_14786633257978093038 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1317767930671323069 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1317767930671323069 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_1317767930671323069 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_1317767930671323069 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_1317767930671323069
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_284144710183295468 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_284144710183295468 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_284144710183295468 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_284144710183295468 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_284144710183295468
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1099715075470891006 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1099715075470891006 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_1099715075470891006 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_1099715075470891006 is received from 10.250.19.102:50010
+081109 203518 143 WARN dfs.DataNode$DataXceiver: Verification failed for blk_1099715075470891006
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_471754296259619840 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_471754296259619840 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_471754296259619840 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_471754296259619840 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_471754296259619840
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_449594047331345671 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_449594047331345671 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 ERROR dfs.DataNode$DataXceiver: Exception in receiveBlock for blk_449594047331345671
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_9300799968410633398 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_9300799968410633398 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_9300799968410633398 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_9300799968410633398 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_9300799968410633398
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_4382118519804569194 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_4382118519804569194 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_4382118519804569194 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_4382118519804569194 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_4382118519804569194
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_5272320698299485427 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_5272320698299485427 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_5272320698299485427 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_5272320698299485427 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_5272320698299485427
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_5430902371175004549 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_5430902371175004549 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_5430902371175004549 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_5430902371175004549 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_5430902371175004549
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8648531165134781131 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8648531165134781131 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8648531165134781131 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8648531165134781131 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_8648531165134781131
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_13209626195475450762 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_13209626195475450762 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_13209626195475450762 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_13209626195475450762 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_13209626195475450762
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_9369401494549231702 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_9369401494549231702 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_9369401494549231702 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_9369401494549231702 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_9369401494549231702
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3596241903117101079 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3596241903117101079 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_3596241903117101079 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_3596241903117101079 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_3596241903117101079
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_6380515292038431164 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_6380515292038431164 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_6380515292038431164 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_6380515292038431164 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_6380515292038431164
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2059649096750449443 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2059649096750449443 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2059649096750449443 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2059649096750449443 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_2059649096750449443
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3340922541517509563 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3340922541517509563 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_3340922541517509563 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_3340922541517509563 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_3340922541517509563
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_5632388719192696429 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_5632388719192696429 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_5632388719192696429 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_5632388719192696429 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_5632388719192696429
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3542543031837692853 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3542543031837692853 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_3542543031837692853 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_3542543031837692853 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_3542543031837692853
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_607998500397213255 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_607998500397213255 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_607998500397213255 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_607998500397213255 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_607998500397213255
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_13423607916383943996 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_13423607916383943996 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_13423607916383943996 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_13423607916383943996 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_13423607916383943996
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1080292167746351011 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1080292167746351011 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_1080292167746351011 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_1080292167746351011 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_1080292167746351011
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2725297201393595548 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2725297201393595548 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2725297201393595548 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2725297201393595548 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_2725297201393595548
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12965348895397629133 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12965348895397629133 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12965348895397629133 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12965348895397629133 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12965348895397629133
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_17062579968282637973 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_17062579968282637973 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_17062579968282637973 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_17062579968282637973 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_17062579968282637973
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_18149565394264216283 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_18149565394264216283 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_18149565394264216283 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_18149565394264216283 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_18149565394264216283
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14360375844662198017 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14360375844662198017 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_14360375844662198017 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_14360375844662198017 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_14360375844662198017
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2414673878679675785 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2414673878679675785 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2414673878679675785 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2414673878679675785 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_2414673878679675785
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8325226397517014918 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8325226397517014918 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8325226397517014918 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8325226397517014918 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_8325226397517014918
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14036040046065015954 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14036040046065015954 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_14036040046065015954 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_14036040046065015954 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_14036040046065015954
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_9991190611582513714 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_9991190611582513714 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_9991190611582513714 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_9991190611582513714 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_9991190611582513714
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_16928029297621021907 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_16928029297621021907 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_16928029297621021907 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_16928029297621021907 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_16928029297621021907
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_11607820687936712383 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_11607820687936712383 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_11607820687936712383 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_11607820687936712383 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_11607820687936712383
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_4582133295103569085 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_4582133295103569085 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_4582133295103569085 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_4582133295103569085 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_4582133295103569085
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8121016039101065215 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8121016039101065215 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8121016039101065215 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8121016039101065215 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_8121016039101065215
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_16677077596014739091 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_16677077596014739091 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_16677077596014739091 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_16677077596014739091 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_16677077596014739091
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14851337361785271835 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14851337361785271835 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 ERROR dfs.DataNode$DataXceiver: Exception in receiveBlock for blk_14851337361785271835
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14846763670519690275 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14846763670519690275 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_14846763670519690275 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_14846763670519690275 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_14846763670519690275
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_6625374622471759303 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_6625374622471759303 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_6625374622471759303 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_6625374622471759303 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_6625374622471759303
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2091944699491451274 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2091944699491451274 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2091944699491451274 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2091944699491451274 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_2091944699491451274
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_4430162963654932594 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_4430162963654932594 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_4430162963654932594 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_4430162963654932594 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_4430162963654932594
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14735406384124390639 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14735406384124390639 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_14735406384124390639 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_14735406384124390639 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_14735406384124390639
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15973475379823692543 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15973475379823692543 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_15973475379823692543 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_15973475379823692543 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_15973475379823692543
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_14239663010484700028 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_14239663010484700028 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_14239663010484700028 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_14239663010484700028 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_14239663010484700028
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_6380655311638846500 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_6380655311638846500 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_6380655311638846500 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_6380655311638846500 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_6380655311638846500
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1830776118892973922 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1830776118892973922 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_1830776118892973922 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_1830776118892973922 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_1830776118892973922
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1289158584663293832 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1289158584663293832 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_1289158584663293832 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_1289158584663293832 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_1289158584663293832
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_13675301742005239233 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_13675301742005239233 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_13675301742005239233 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_13675301742005239233 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2141056060917058533 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2141056060917058533 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2141056060917058533 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2141056060917058533 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_2141056060917058533
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_11948523689864419470 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_11948523689864419470 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_11948523689864419470 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_11948523689864419470 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_11948523689864419470
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_6461903101350549483 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_6461903101350549483 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_6461903101350549483 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_6461903101350549483 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_6461903101350549483
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_6833952316631766781 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_6833952316631766781 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_6833952316631766781 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_6833952316631766781 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_6833952316631766781
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12356737343676258522 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12356737343676258522 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12356737343676258522 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12356737343676258522 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12356737343676258522
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_6076526207761141613 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_6076526207761141613 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_6076526207761141613 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_6076526207761141613 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_6076526207761141613
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_5792291213221532314 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_5792291213221532314 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_5792291213221532314 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_5792291213221532314 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_5792291213221532314
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_935485744318587489 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_935485744318587489 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_935485744318587489 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_935485744318587489 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_935485744318587489
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12973108463968055528 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12973108463968055528 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12973108463968055528 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12973108463968055528 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12973108463968055528
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3604021981102904591 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3604021981102904591 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_3604021981102904591 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_3604021981102904591 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_3604021981102904591
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1452095489288530287 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1452095489288530287 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_1452095489288530287 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_1452095489288530287 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_1452095489288530287
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_9770466021908823120 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_9770466021908823120 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_9770466021908823120 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_9770466021908823120 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_9770466021908823120
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_11888595779357469365 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_11888595779357469365 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_11888595779357469365 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_11888595779357469365 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_11888595779357469365
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_5537222673335687808 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_5537222673335687808 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_5537222673335687808 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_5537222673335687808 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_5537222673335687808
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_11442768819632185559 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_11442768819632185559 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_11442768819632185559 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_11442768819632185559 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_11442768819632185559
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8823080882723148179 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8823080882723148179 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8823080882723148179 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8823080882723148179 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_8823080882723148179
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_4955234531976455757 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_4955234531976455757 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_4955234531976455757 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_4955234531976455757 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_4955234531976455757
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3470819123291810893 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3470819123291810893 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 ERROR dfs.DataNode$DataXceiver: Exception in receiveBlock for blk_3470819123291810893
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_6618466647819046977 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_6618466647819046977 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_6618466647819046977 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_6618466647819046977 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_6618466647819046977
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_17221123149127917031 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_17221123149127917031 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_17221123149127917031 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_17221123149127917031 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_17221123149127917031
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8355552900713652014 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8355552900713652014 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8355552900713652014 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8355552900713652014 is received from 10.250.19.102:50010
+081109 203518 143 WARN dfs.DataNode$DataXceiver: Verification failed for blk_8355552900713652014
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1434331099444646564 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_1434331099444646564 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_1434331099444646564 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_1434331099444646564 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_1434331099444646564
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_16565693298900564848 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_16565693298900564848 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_16565693298900564848 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_16565693298900564848 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_16565693298900564848
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_7720531328254826427 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_7720531328254826427 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7720531328254826427 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_7720531328254826427 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_7720531328254826427
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_4353778133543341931 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_4353778133543341931 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_4353778133543341931 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_4353778133543341931 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_4353778133543341931
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_5059482677362883481 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_5059482677362883481 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_5059482677362883481 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_5059482677362883481 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_5059482677362883481
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12925729618322257494 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12925729618322257494 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12925729618322257494 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12925729618322257494 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12925729618322257494
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_582527877528687409 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_582527877528687409 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_582527877528687409 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_582527877528687409 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_582527877528687409
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2493923057401636219 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2493923057401636219 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2493923057401636219 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2493923057401636219 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_2493923057401636219
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8062979821118888885 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8062979821118888885 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8062979821118888885 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8062979821118888885 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15005318674154388857 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15005318674154388857 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_15005318674154388857 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_15005318674154388857 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_15005318674154388857
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12633518452712574430 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12633518452712574430 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12633518452712574430 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12633518452712574430 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12633518452712574430
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3895976731385908672 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3895976731385908672 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_3895976731385908672 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_3895976731385908672 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_3895976731385908672
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_10937076109771038079 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_10937076109771038079 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_10937076109771038079 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_10937076109771038079 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_10937076109771038079
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3553283080207999448 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3553283080207999448 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_3553283080207999448 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_3553283080207999448 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_3553283080207999448
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_16562441694921860406 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_16562441694921860406 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_16562441694921860406 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_16562441694921860406 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_16562441694921860406
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2922835027825232380 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2922835027825232380 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2922835027825232380 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2922835027825232380 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_2922835027825232380
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_2023617791932638809 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_2023617791932638809 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2023617791932638809 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_2023617791932638809 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_2023617791932638809
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_7700191829723247312 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_7700191829723247312 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7700191829723247312 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_7700191829723247312 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_7700191829723247312
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_16278861973300937448 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_16278861973300937448 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_16278861973300937448 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_16278861973300937448 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_16278861973300937448
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15217519775923367041 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15217519775923367041 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_15217519775923367041 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_15217519775923367041 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_15217519775923367041
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12610665136822417503 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12610665136822417503 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12610665136822417503 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12610665136822417503 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12610665136822417503
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3168491913749642052 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3168491913749642052 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_3168491913749642052 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_3168491913749642052 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_3168491913749642052
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8731618948329920805 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8731618948329920805 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8731618948329920805 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8731618948329920805 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_8731618948329920805
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_10425943983428559830 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_10425943983428559830 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_10425943983428559830 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_10425943983428559830 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_10425943983428559830
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12598796423830496505 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12598796423830496505 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12598796423830496505 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12598796423830496505 is received from 10.250.19.102:50010
+081109 203518 143 WARN dfs.DataNode$DataXceiver: Verification failed for blk_12598796423830496505
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12147180804787926719 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12147180804787926719 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12147180804787926719 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12147180804787926719 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12147180804787926719
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_4941288093942585712 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_4941288093942585712 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_4941288093942585712 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_4941288093942585712 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_4941288093942585712
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12906122930371773147 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12906122930371773147 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12906122930371773147 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12906122930371773147 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12906122930371773147
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_15857895263232105701 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_15857895263232105701 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_15857895263232105701 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_15857895263232105701 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_15857895263232105701
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_133969481194779580 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_133969481194779580 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_133969481194779580 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_133969481194779580 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_133969481194779580
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8528755379409586840 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8528755379409586840 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8528755379409586840 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8528755379409586840 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_8528755379409586840
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_12622673656451657169 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_12622673656451657169 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_12622673656451657169 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_12622673656451657169 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_12622673656451657169
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_7045941136094270508 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_7045941136094270508 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7045941136094270508 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_7045941136094270508 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_7045941136094270508
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_3405913314873211429 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_3405913314873211429 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_3405913314873211429 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_3405913314873211429 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_3405913314873211429
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_8833309617985920537 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_8833309617985920537 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8833309617985920537 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_8833309617985920537 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_8833309617985920537
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_5020709255370336541 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_5020709255370336541 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_5020709255370336541 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_5020709255370336541 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_5020709255370336541
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_990327986693479359 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_990327986693479359 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_990327986693479359 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_990327986693479359 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_990327986693479359
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_16220359906318991789 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Received block blk_16220359906318991789 src: /10.250.19.102:54106 dest: /10.250.19.102:50010 of size 67108864
+081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_16220359906318991789 terminating
+081109 203518 143 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: block blk_16220359906318991789 is received from 10.250.19.102:50010
+081109 203518 143 INFO dfs.DataNode$DataDirectoryScanner: Verification succeeded for blk_16220359906318991789
